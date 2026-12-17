@@ -1,53 +1,51 @@
+# See docs at: https://mystmd.org/guide/frontmatter
 version: 1
 project:
-  # id: ubcgif-YEAR-AUTHORS-CONFERENCE
-  # title: TITLE
-  # description: DESCRIPTION
+  id: ubcgif-2026-deleersnyder-etal-segcmf
+  title: 'Empygrad brings gradients to empymod: CSEM inversion with anisotropy within the SimPEG framework'
+  description: 'Analytical Jacobians for isotropic and anisotropic resistivity in empygrad, used with SimPEG to invert synthetic CSEM data over an anisotropic graphitic schist.'
   authors:
-    # - name: AUTHOR 1
-    #   email: EMAIL
-    #   corresponding: true
-    #   orcid: ORCID
-    #   affiliation:
-    #     id: ubc
-    #     name: Geophysical Inversion Facility, University of British Columbia, Vancouver, British Columbia
-    # - name: Lindsey J. Heagy
-    #   email: lheagy@eoas.ubc.ca
-    #   corresponding: true
-    #   orcid: 0000-0002-1551-5926
-    #   affiliation: ubc
-    # - name: Douglas W. Oldenburg
-    #   affiliation: ubc
-    #   email: doug@eos.ubc.ca
-    #   orcid: 0000-0002-4327-2124
-  # banner: banner.png
+    - name: Wouter Deleersnyder
+      email: wdls@eoas.ubc.ca
+      orcid: 0000-0003-4481-1801
+      corresponding: true
+      affiliation: ubc
+    - name: Dieter Werthmüller
+      email: dieter@werthmuller.org
+      orcid: 0000-0002-8575-2484
+      corresponding: false
+      affiliation: eth
+    - name: Santiago Soler
+      email: ssoler@eoas.ubc.ca
+      orcid: 0000-0001-9202-5317
+      corresponding: false
+      affiliation: ubc
+    - name: Lindsey J. Heagy
+      email: lheagy@eoas.ubc.ca
+      orcid: 0000-0002-1551-5926
+      corresponding: false
+      affiliation: ubc
+  affiliations:
+    - id: ubc
+      name: Geophysical Inversion Facility, University of British Columbia, Vancouver, British Columbia, Canada
+    - id: eth
+      name: Institute of Geophysics, ETH Zurich, Switzerland
   thumbnail: thumbnail.png
-  # subject: Electromagnetics
   venue:
-    # title: CONFERENCE NAME
-    # url: CONFERENCE URL
+    title: 'SEG Critical Minerals Forum 2026'
+    url: https://seg.org/calendar_events/critical-minerals-forum/
+  date: 2026-10-27
   # license: CC-BY-4.0
   # open_access: true
   # doi: DOI
-  # date: YYYY-MM-DD
-  abbreviations:
-    # DC: direct current
-    # EM: electromagnetics
-  # github:
-  # bibliography: []
-  # keywords:
-  #   - Controlled source electromagnetics (CSEM)
-  #   - Downhole methods
-  #   - Numerical modelling
-  #   - Electrical properties
-  #   - Magnetic properties
+  # github: https://github.com/ubcgif/2026-deleersnyder-etal-segcmf-empygrad-anisotropy
+  bibliography:
+    - references.bib
+  keywords:
+    - Controlled-source electromagnetics (CSEM)
+    - Anisotropy
+    - Inversion
+    - SimPEG
+    - Open-source
 site:
   template: article-theme
-  actions:
-    # - title: pdf
-    #   url: ARTICLE-NAME.pdf
-    #   static: true
-    # - title: slides
-    #   url: presentation/SLIDES-NAME.pdf
-    #   static: true
-  # domains: []
